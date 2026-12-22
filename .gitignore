@@ -1,0 +1,9 @@
+node_modules/
+.agent-context-gate/
+agent-context-gate.config.json
+*.local.json
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db

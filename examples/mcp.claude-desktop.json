@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "agent-context-gate": {
+      "command": "node",
+      "args": [
+        "/absolute/path/to/agent-context-gate/src/mcp.js"
+      ],
+      "env": {
+        "ACG_DATA_DIR": "/absolute/path/to/.agent-context-gate",
+        "ACG_LOCAL_BASE_URL": "http://127.0.0.1:30002/v1",
+        "ACG_LOCAL_MODEL": "your-local-model",
+        "ACG_LOCAL_API_KEY": ""
+      }
+    }
+  }
+}

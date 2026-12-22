@@ -1,0 +1,31 @@
+{
+  "dataDir": "./.agent-context-gate",
+  "upstream": "https://api.anthropic.com",
+  "proxy": {
+    "host": "127.0.0.1",
+    "port": 18080
+  },
+  "limits": {
+    "hardBytes": 10000,
+    "targetBytes": 9600,
+    "toolBudgetBytes": 3600,
+    "systemBudgetBytes": 1400,
+    "metaBudgetBytes": 2600
+  },
+  "local": {
+    "baseUrl": "http://127.0.0.1:11434/v1",
+    "model": "qwen2.5:14b",
+    "apiKey": "",
+    "timeoutMs": 240000,
+    "reasoningEffort": "",
+    "temperature": 0.2
+  },
+  "state": {
+    "maxCuratedChars": 18000,
+    "maxStateChars": 1100,
+    "archiveFullChars": 60000,
+    "archiveDeltaChars": 18000,
+    "maxSessions": 40,
+    "cacheMaxEntries": 80
+  }
+}

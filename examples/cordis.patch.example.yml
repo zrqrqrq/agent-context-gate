@@ -1,0 +1,9 @@
+# Example: route an Anthropic-compatible provider through the local gate.
+# Keep your real API key in your client/secret store; the proxy forwards auth headers.
+providers:
+  external-anthropic:
+    type: anthropic-messages
+    baseURL: http://127.0.0.1:18080   # previously https://api.anthropic.com or your gateway
+    apiKey: ${YOUR_UPSTREAM_API_KEY}
+
+# Do NOT route local providers (e.g. http://127.0.0.1:30002/v1) through the gate.

@@ -1,0 +1,38 @@
+{
+  "name": "agent-context-gate",
+  "version": "1.0.0",
+  "description": "Hard-capped structured context compression proxy + MCP server for closed-API coding agents. Turns huge conversation histories into a compact G/F/D/P/A/X/N state checkpoint with recoverable local archives.",
+  "license": "MIT",
+  "type": "commonjs",
+  "main": "src/compressor.js",
+  "bin": {
+    "agent-context-gate": "src/cli.js",
+    "agent-context-gate-mcp": "src/mcp.js"
+  },
+  "files": [
+    "src",
+    "skills",
+    "examples",
+    "docs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/cli.js serve",
+    "mcp": "node src/mcp.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "context-compression",
+    "context-engineering",
+    "llm-agent",
+    "prompt-compression",
+    "anthropic",
+    "openai-compatible"
+  ]
+}
